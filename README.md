@@ -1,4 +1,4 @@
-# Vazamento temporal na predição de baixo peso ao nascer com o SINASC
+# Código de análise: predição de baixo peso com dados do SINASC
 
 Código e saídas da análise. O estudo mede quanto do desempenho de modelos de predição de baixo peso ao nascer depende de informações conhecidas só no fim da gestação ou no parto.
 
