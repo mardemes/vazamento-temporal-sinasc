@@ -25,7 +25,8 @@ O notebook baixa os microdados do servidor público do DATASUS, então não há 
 | 7 | Modelo de São Paulo aplicado ao Piauí (pergunta 2) |
 | 8 | Amostra mínima e curva de aprendizagem por município (pergunta 3) |
 | 9 e 10 | Análises de sensibilidade, figuras e resumo |
+| 11 | Semanas e tipo de parto em separado; verificação com 2025; mudança no registro do estado civil no Piauí |
 
 ## Dados
 
-Sistema de Informações sobre Nascidos Vivos (SINASC), Piauí e São Paulo, 2019 a 2024. Dados públicos e sem identificação das pessoas.
+Sistema de Informações sobre Nascidos Vivos (SINASC), Piauí e São Paulo, 2019 a 2024, e 2025 na verificação adicional. Dados públicos e sem identificação das pessoas.
